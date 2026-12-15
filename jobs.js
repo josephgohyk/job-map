@@ -22,7 +22,9 @@ window.JOBS=[
 "note": "午前中は系列の保育園で勤務。給与は岡山市の一覧表（2026年10月更新）より。見学可：086-226-3043",
 "lat": 34.648327,
 "lng": 133.898407,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 2,
@@ -46,7 +48,9 @@ window.JOBS=[
 "note": "勤務時間が短く体の負担が少なめ。課題作文あり。2027年4月採用",
 "lat": 33.590084,
 "lng": 130.401581,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": true,
+"apr27": true
 },
 {
 "id": 3,
@@ -70,7 +74,9 @@ window.JOBS=[
 "note": "まとめ役のポジション。採用人数が少ない",
 "lat": 33.590084,
 "lng": 130.401581,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": true,
+"apr27": true
 },
 {
 "id": 4,
@@ -93,7 +99,9 @@ window.JOBS=[
 "note": "",
 "lat": 34.40678,
 "lng": 135.314087,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 5,
@@ -116,7 +124,9 @@ window.JOBS=[
 "note": "",
 "lat": 34.398758,
 "lng": 135.343109,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 6,
@@ -139,7 +149,9 @@ window.JOBS=[
 "note": "実働6時間で体の負担が少なめ",
 "lat": 34.574738,
 "lng": 135.492264,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 8,
@@ -162,7 +174,9 @@ window.JOBS=[
 "note": "",
 "lat": 34.799515,
 "lng": 135.782974,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 9,
@@ -185,7 +199,9 @@ window.JOBS=[
 "note": "管理職候補",
 "lat": 34.835728,
 "lng": 135.736053,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 10,
@@ -208,7 +224,9 @@ window.JOBS=[
 "note": "住宅手当1万円（規程あり）",
 "lat": 34.732864,
 "lng": 135.35527,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 11,
@@ -231,7 +249,9 @@ window.JOBS=[
 "note": "",
 "lat": 34.740223,
 "lng": 135.334137,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": true
 },
 {
 "id": 12,
@@ -254,7 +274,9 @@ window.JOBS=[
 "note": "責任者候補",
 "lat": 34.372749,
 "lng": 132.549042,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 13,
@@ -277,7 +299,9 @@ window.JOBS=[
 "note": "熊野町は筆の産地",
 "lat": 34.339752,
 "lng": 132.584137,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 14,
@@ -300,7 +324,9 @@ window.JOBS=[
 "note": "「子どもと遊ぶ体力が必要」との記載あり。ハローワーク経由の応募",
 "lat": 34.34367,
 "lng": 134.127686,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 15,
@@ -323,7 +349,9 @@ window.JOBS=[
 "note": "ハローワーク経由の応募。賞与実績あり",
 "lat": 34.35128,
 "lng": 134.088974,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 16,
@@ -346,7 +374,9 @@ window.JOBS=[
 "note": "ハローワーク経由の応募",
 "lat": 33.825703,
 "lng": 132.785278,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 17,
@@ -369,7 +399,9 @@ window.JOBS=[
 "note": "車通勤可",
 "lat": 33.603371,
 "lng": 130.716461,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 18,
@@ -392,7 +424,9 @@ window.JOBS=[
 "note": "",
 "lat": 33.693764,
 "lng": 131.008987,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 19,
@@ -415,7 +449,9 @@ window.JOBS=[
 "note": "平日は短時間勤務",
 "lat": 34.57357,
 "lng": 135.772919,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 21,
@@ -438,7 +474,9 @@ window.JOBS=[
 "note": "",
 "lat": 41.806835,
 "lng": 140.742813,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 22,
@@ -461,7 +499,9 @@ window.JOBS=[
 "note": "ハローワーク経由の応募",
 "lat": 43.101101,
 "lng": 141.414795,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 23,
@@ -484,7 +524,9 @@ window.JOBS=[
 "note": "開始時期が早めなので要相談",
 "lat": 38.074314,
 "lng": 140.86171,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 24,
@@ -507,7 +549,9 @@ window.JOBS=[
 "note": "児童館の仕事。2027年4月スタートで時期がぴったり",
 "lat": 38.244175,
 "lng": 140.90004,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": true,
+"apr27": true
 },
 {
 "id": 25,
@@ -530,7 +574,9 @@ window.JOBS=[
 "note": "児童館の仕事。宮城県内で転勤の可能性あり",
 "lat": 38.103729,
 "lng": 140.909622,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": true,
+"apr27": false
 },
 {
 "id": 26,
@@ -553,7 +599,9 @@ window.JOBS=[
 "note": "市の職員としての雇用",
 "lat": 35.923084,
 "lng": 139.488419,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 27,
@@ -576,7 +624,9 @@ window.JOBS=[
 "note": "",
 "lat": 35.845871,
 "lng": 139.532547,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 28,
@@ -599,7 +649,9 @@ window.JOBS=[
 "note": "賞与が多い",
 "lat": 35.810699,
 "lng": 139.580368,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": true
 },
 {
 "id": 29,
@@ -622,7 +674,9 @@ window.JOBS=[
 "note": "",
 "lat": 35.621613,
 "lng": 139.568039,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 30,
@@ -645,7 +699,9 @@ window.JOBS=[
 "note": "年間休日140日と多い",
 "lat": 35.460762,
 "lng": 139.508545,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 31,
@@ -668,7 +724,9 @@ window.JOBS=[
 "note": "長期休みは勤務時間が長め",
 "lat": 35.482033,
 "lng": 139.611374,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 32,
@@ -691,7 +749,9 @@ window.JOBS=[
 "note": "社宅・引越し補助あり",
 "lat": 34.9711,
 "lng": 138.392914,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 33,
@@ -714,7 +774,9 @@ window.JOBS=[
 "note": "",
 "lat": 34.94109,
 "lng": 138.399612,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 34,
@@ -737,7 +799,9 @@ window.JOBS=[
 "note": "社宅・寮あり",
 "lat": 34.756557,
 "lng": 137.761627,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 35,
@@ -760,7 +824,9 @@ window.JOBS=[
 "note": "固定残業45時間分は多め。実際の残業を面接で確認を",
 "lat": 35.16087,
 "lng": 136.954758,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 36,
@@ -783,7 +849,9 @@ window.JOBS=[
 "note": "3月までは近くの施設で研修可",
 "lat": 34.997536,
 "lng": 137.038773,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": true
 },
 {
 "id": 37,
@@ -806,7 +874,9 @@ window.JOBS=[
 "note": "習い事プログラムのサポートあり",
 "lat": 35.15836,
 "lng": 137.00769,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 38,
@@ -829,7 +899,9 @@ window.JOBS=[
 "note": "住所は町名まで（番地は求人で確認を）。ハローワーク紹介状が必要",
 "lat": 32.860344,
 "lng": 130.600922,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 39,
@@ -852,7 +924,9 @@ window.JOBS=[
 "note": "島での生活。土日勤務・屋外や立ち仕事あり。住宅手当あり",
 "lat": 34.459797,
 "lng": 133.99559,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 40,
@@ -875,7 +949,9 @@ window.JOBS=[
 "note": "社員寮あり（月8,000円〜）。夜間勤務の可能性あり",
 "lat": 34.459797,
 "lng": 133.99559,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 41,
@@ -898,7 +974,9 @@ window.JOBS=[
 "note": "予備の選択肢。寮あり・社会保険あり",
 "lat": 34.459797,
 "lng": 133.99559,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 42,
@@ -921,7 +999,9 @@ window.JOBS=[
 "note": "詳細の閲覧には無料の会員登録が必要。条件は未確認",
 "lat": 42.570854,
 "lng": 141.356247,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "id": 43,
@@ -944,7 +1024,9 @@ window.JOBS=[
 "note": "詳細の閲覧には無料の会員登録が必要。ピンは野田市の中心付近（目安）",
 "lat": 35.942951,
 "lng": 139.86824,
-"checked": "2026-12-15"
+"checked": "2026-12-15",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "jidokan",
@@ -967,7 +1049,9 @@ window.JOBS=[
 "id": 45,
 "lat": 40.520069,
 "lng": 140.579987,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -990,7 +1074,9 @@ window.JOBS=[
 "id": 46,
 "lat": 39.142941,
 "lng": 141.127518,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1013,7 +1099,9 @@ window.JOBS=[
 "id": 47,
 "lat": 38.161694,
 "lng": 140.289215,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1036,7 +1124,9 @@ window.JOBS=[
 "id": 48,
 "lat": 38.730213,
 "lng": 139.835556,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1059,7 +1149,9 @@ window.JOBS=[
 "id": 49,
 "lat": 36.951771,
 "lng": 140.896118,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1082,7 +1174,9 @@ window.JOBS=[
 "id": 50,
 "lat": 36.024071,
 "lng": 140.057648,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "jidokan",
@@ -1105,7 +1199,9 @@ window.JOBS=[
 "id": 51,
 "lat": 35.933224,
 "lng": 139.996277,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": true,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1128,7 +1224,9 @@ window.JOBS=[
 "id": 53,
 "lat": 36.862389,
 "lng": 140.030106,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1151,7 +1249,9 @@ window.JOBS=[
 "id": 54,
 "lat": 36.484791,
 "lng": 139.81218,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1174,7 +1274,9 @@ window.JOBS=[
 "id": 55,
 "lat": 36.272202,
 "lng": 139.211761,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1197,7 +1299,9 @@ window.JOBS=[
 "id": 57,
 "lat": 35.672321,
 "lng": 140.013702,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1220,7 +1324,9 @@ window.JOBS=[
 "id": 58,
 "lat": 35.620731,
 "lng": 140.090622,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": true,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1243,7 +1349,9 @@ window.JOBS=[
 "id": 59,
 "lat": 35.785545,
 "lng": 139.895782,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1266,7 +1374,9 @@ window.JOBS=[
 "id": 60,
 "lat": 36.682259,
 "lng": 137.268478,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1289,7 +1399,9 @@ window.JOBS=[
 "id": 61,
 "lat": 36.700111,
 "lng": 137.212601,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1312,7 +1424,9 @@ window.JOBS=[
 "id": 62,
 "lat": 36.557018,
 "lng": 136.699493,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1335,7 +1449,9 @@ window.JOBS=[
 "id": 63,
 "lat": 36.245705,
 "lng": 137.976028,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1358,7 +1474,9 @@ window.JOBS=[
 "id": 64,
 "lat": 35.358997,
 "lng": 137.133713,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1381,7 +1499,9 @@ window.JOBS=[
 "id": 66,
 "lat": 34.71574,
 "lng": 136.402374,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1404,7 +1524,9 @@ window.JOBS=[
 "id": 67,
 "lat": 34.882313,
 "lng": 136.622574,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1427,7 +1549,9 @@ window.JOBS=[
 "id": 68,
 "lat": 34.966183,
 "lng": 136.6026,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1450,7 +1574,9 @@ window.JOBS=[
 "id": 69,
 "lat": 35.05294,
 "lng": 136.00679,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1473,7 +1599,9 @@ window.JOBS=[
 "id": 70,
 "lat": 35.018002,
 "lng": 135.960724,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1496,7 +1624,9 @@ window.JOBS=[
 "id": 71,
 "lat": 34.794449,
 "lng": 135.543503,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": true
 },
 {
 "cat": "gakudo",
@@ -1519,7 +1649,9 @@ window.JOBS=[
 "id": 72,
 "lat": 34.800827,
 "lng": 135.501205,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": true
 },
 {
 "cat": "gakudo",
@@ -1542,7 +1674,9 @@ window.JOBS=[
 "id": 73,
 "lat": 34.737175,
 "lng": 135.471817,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1565,7 +1699,9 @@ window.JOBS=[
 "id": 74,
 "lat": 34.929798,
 "lng": 137.171234,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": true,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1588,7 +1724,9 @@ window.JOBS=[
 "id": 75,
 "lat": 35.142349,
 "lng": 136.902618,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1611,7 +1749,9 @@ window.JOBS=[
 "id": 76,
 "lat": 35.061199,
 "lng": 136.935776,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1634,7 +1774,9 @@ window.JOBS=[
 "id": 77,
 "lat": 34.733067,
 "lng": 135.336227,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": true,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1657,7 +1799,9 @@ window.JOBS=[
 "id": 78,
 "lat": 34.823162,
 "lng": 135.415451,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "jidokan",
@@ -1680,7 +1824,9 @@ window.JOBS=[
 "id": 79,
 "lat": 34.659981,
 "lng": 135.135681,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1703,7 +1849,9 @@ window.JOBS=[
 "id": 80,
 "lat": 34.000618,
 "lng": 130.919724,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": true,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1726,7 +1874,9 @@ window.JOBS=[
 "id": 81,
 "lat": 34.169544,
 "lng": 132.214981,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "jidokan",
@@ -1749,7 +1899,9 @@ window.JOBS=[
 "id": 82,
 "lat": 34.12664,
 "lng": 134.546143,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1772,7 +1924,9 @@ window.JOBS=[
 "id": 83,
 "lat": 34.681339,
 "lng": 131.837387,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1795,7 +1949,9 @@ window.JOBS=[
 "id": 84,
 "lat": 34.671772,
 "lng": 133.911163,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "jidokan",
@@ -1818,7 +1974,9 @@ window.JOBS=[
 "id": 85,
 "lat": 33.586418,
 "lng": 130.39772,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1841,7 +1999,9 @@ window.JOBS=[
 "id": 86,
 "lat": 32.770634,
 "lng": 129.96051,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1864,7 +2024,9 @@ window.JOBS=[
 "id": 87,
 "lat": 31.388988,
 "lng": 130.473206,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1887,7 +2049,9 @@ window.JOBS=[
 "id": 89,
 "lat": 26.434395,
 "lng": 127.798828,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1910,7 +2074,9 @@ window.JOBS=[
 "id": 90,
 "lat": 26.221636,
 "lng": 127.729446,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "gakudo",
@@ -1933,7 +2099,9 @@ window.JOBS=[
 "id": 91,
 "lat": 26.097443,
 "lng": 127.69725,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -1957,7 +2125,9 @@ window.JOBS=[
 "id": 92,
 "lat": 33.595295,
 "lng": 130.405487,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": true
 },
 {
 "cat": "culture",
@@ -1981,7 +2151,9 @@ window.JOBS=[
 "id": 93,
 "lat": 35.165794,
 "lng": 136.904938,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2005,7 +2177,9 @@ window.JOBS=[
 "id": 94,
 "lat": 34.744926,
 "lng": 136.500809,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": true
 },
 {
 "cat": "culture",
@@ -2029,7 +2203,9 @@ window.JOBS=[
 "id": 95,
 "lat": 34.974277,
 "lng": 138.385635,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": true
 },
 {
 "cat": "culture",
@@ -2052,7 +2228,9 @@ window.JOBS=[
 "id": 96,
 "lat": 34.714684,
 "lng": 134.86702,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": true
 },
 {
 "cat": "culture",
@@ -2075,7 +2253,9 @@ window.JOBS=[
 "id": 97,
 "lat": 36.572834,
 "lng": 136.667191,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2098,7 +2278,9 @@ window.JOBS=[
 "id": 98,
 "lat": 34.697662,
 "lng": 135.503998,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2121,7 +2303,9 @@ window.JOBS=[
 "id": 99,
 "lat": 35.135368,
 "lng": 136.955215,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2144,7 +2328,9 @@ window.JOBS=[
 "id": 100,
 "lat": 34.458324,
 "lng": 135.457458,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2167,7 +2353,9 @@ window.JOBS=[
 "id": 101,
 "lat": 34.50877,
 "lng": 135.415222,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2190,7 +2378,9 @@ window.JOBS=[
 "id": 102,
 "lat": 34.769993,
 "lng": 135.469788,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2213,7 +2403,9 @@ window.JOBS=[
 "id": 103,
 "lat": 34.428345,
 "lng": 132.742554,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2237,7 +2429,9 @@ window.JOBS=[
 "id": 104,
 "lat": 38.295341,
 "lng": 141.005066,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "art",
@@ -2261,7 +2455,9 @@ window.JOBS=[
 "id": 105,
 "lat": 35.037243,
 "lng": 135.794586,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": true
 },
 {
 "cat": "art",
@@ -2284,7 +2480,9 @@ window.JOBS=[
 "id": 106,
 "lat": 35.165424,
 "lng": 136.894913,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 },
 {
 "cat": "culture",
@@ -2308,6 +2506,8 @@ window.JOBS=[
 "id": 107,
 "lat": 35.018173,
 "lng": 135.758896,
-"checked": "2026-12-16"
+"checked": "2026-12-16",
+"artDeg": false,
+"apr27": false
 }
 ];

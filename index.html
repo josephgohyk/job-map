@@ -50,6 +50,14 @@ dt{color:var(--mut)}dd{margin:0}
 .pin{width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .cl{background:var(--ink);color:#fff;border:3px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.35)}
 .help{position:absolute;z-index:550;right:12px;bottom:28px;background:var(--panel);border-radius:10px;padding:8px 12px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.15);max-width:calc(100% - 24px)}
+.fbtn{border-style:dashed}
+.fbtn.act{background:#fff3d6;border:1px solid #c98a00;color:#6b4a00}
+#fpanel{margin-top:8px;background:#f6f4ef;border-radius:10px;padding:10px}
+#fpanel .row{display:flex;flex-wrap:wrap;gap:6px}
+#fpanel .ft{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font:inherit;font-size:14px;min-height:36px;cursor:pointer}
+#fpanel .ft[aria-pressed=true]{background:#c98a00;border-color:#c98a00;color:#fff}
+#fpanel .fx{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:12px;color:var(--mut)}
+#fpanel .fx button{border:0;background:none;color:var(--ink);text-decoration:underline;font:inherit;font-size:13px;cursor:pointer;padding:4px}
 :focus-visible{outline:3px solid #2f5d8a;outline-offset:2px}
 </style>
 </head>
@@ -58,6 +66,7 @@ dt{color:var(--mut)}dd{margin:0}
   <h1>お仕事マップ</h1>
   <p class="sub">学童・児童館・美術館・ギャラリー・文化施設｜<span id="cnt"></span>件｜<span id="chk"></span>時点</p>
   <div class="chips" id="chips" role="group" aria-label="仕事の種類"></div>
+  <div id="fpanel" hidden role="group" aria-label="絞り込み"></div>
   <div class="urgent" id="urgent" hidden></div>
 </header>
 <main>
@@ -119,23 +128,39 @@ function show(j){
 }
 
 let cur='all';
+const FIL=[['pay','月給20万円以上',j=>(j.payMin||0)>=200000],['sei','正職員のみ',j=>/^正/.test(j.emp||'')],
+  ['art','美大卒が応募条件',j=>!!j.artDeg],['apr','2027年4月スタート',j=>!!j.apr27]];
+const on=new Set();let fopen=false;
+const pass=j=>FIL.every(([k,,f])=>!on.has(k)||f(j));
+const fp=document.getElementById('fpanel');
 const chips=document.getElementById('chips');
 const opts=[['all','すべて',null]].concat(Object.entries(CATS).filter(([k])=>jobs.some(j=>j.cat===k)).map(([k,v])=>[k,v.n,v.c]));
 function render(){
-  const list=jobs.filter(j=>cur==='all'||j.cat===cur);
-  chips.innerHTML=opts.map(([k,n,c])=>{const cnt=k==='all'?jobs.length:jobs.filter(j=>j.cat===k).length;
+  const base=jobs.filter(pass);
+  const list=base.filter(j=>cur==='all'||j.cat===cur);
+  chips.innerHTML='<button class="chip fbtn'+(on.size?' act':'')+'" data-f="1" aria-expanded="'+fopen+'">絞り込み'+(on.size?'（'+on.size+'）':'')+' '+(fopen?'▲':'▼')+'</button>'+
+   opts.map(([k,n,c])=>{const cnt=k==='all'?base.length:base.filter(j=>j.cat===k).length;
     return '<button class="chip" data-k="'+k+'" aria-pressed="'+(k===cur)+'">'+(c?'<span class="dot" style="background:'+c+'"></span>':'')+esc(n)+' '+cnt+'</button>'}).join('');
   group.clearLayers();group.addLayers(markers.filter(m=>list.includes(m.job)));
   document.getElementById('cnt').textContent=list.length;
+  fp.hidden=!fopen;
+  fp.innerHTML='<div class="row">'+FIL.map(([k,n,f])=>'<button class="ft" data-k="'+k+'" aria-pressed="'+on.has(k)+'">'+esc(n)+'</button>').join('')+'</div>'+
+   '<div class="fx"><span>'+(on.size?'条件に合う求人：'+base.length+'件':'押すと条件に合う求人だけを表示します')+'</span>'+(on.size?'<button data-clear="1">条件をクリア</button>':'')+'</div>';
+  const hp=document.getElementById('help');
+  if(!list.length){hp.hidden=false;hp.textContent='条件に合う求人がありません。絞り込みの条件を減らしてください。'}
+  else if(on.size||cur!=='all'){hp.textContent='数字の丸を押すと拡大します。ピンを押すと詳細が出ます。'}
   if(list.length)map.fitBounds(L.latLngBounds(list.map(j=>[j.lat,j.lng])),{padding:[30,30],maxZoom:12});
 }
-chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;sheet.classList.remove('on');render()});
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;if(b.dataset.f){fopen=!fopen;render();return}cur=b.dataset.k;sheet.classList.remove('on');render()});
 
+fp.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.clear)on.clear();else{const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k)}
+  sheet.classList.remove('on');render()});
 const urg=jobs.filter(j=>{const d=daysLeft(j.dl);return d!==null&&d>=0&&d<=14});
 const ug=document.getElementById('urgent');
 if(urg.length){ug.hidden=false;ug.innerHTML='締切が近い：'+urg.map(j=>'<button data-id="'+j.id+'">'+esc(j.short||j.facility.replace(/（.*?）/g,''))+'（あと'+daysLeft(j.dl)+'日）</button>').join(' ');
   ug.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const m=markers.find(x=>x.job.id==b.dataset.id);
-    cur='all';render();focus(m.job)})}
+    cur='all';if(!pass(m.job))on.clear();render();focus(m.job)})}
 render();
 }
 </script>
