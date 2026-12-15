@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>お仕事マップ｜学童・美術館・アート教室</title>
+<title>お仕事マップ｜学童・児童館・美術館</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
@@ -56,7 +56,7 @@ dt{color:var(--mut)}dd{margin:0}
 <body>
 <header>
   <h1>お仕事マップ</h1>
-  <p class="sub">学童・児童館・美術館・こどもアート教室｜<span id="cnt"></span>件｜<span id="chk"></span>時点</p>
+  <p class="sub">学童・児童館・美術館｜<span id="cnt"></span>件｜<span id="chk"></span>時点</p>
   <div class="chips" id="chips" role="group" aria-label="仕事の種類"></div>
   <div class="urgent" id="urgent" hidden></div>
 </header>
@@ -120,7 +120,7 @@ function show(j){
 
 let cur='all';
 const chips=document.getElementById('chips');
-const opts=[['all','すべて',null]].concat(Object.entries(CATS).map(([k,v])=>[k,v.n,v.c]));
+const opts=[['all','すべて',null]].concat(Object.entries(CATS).filter(([k])=>jobs.some(j=>j.cat===k)).map(([k,v])=>[k,v.n,v.c]));
 function render(){
   const list=jobs.filter(j=>cur==='all'||j.cat===cur);
   chips.innerHTML=opts.map(([k,n,c])=>{const cnt=k==='all'?jobs.length:jobs.filter(j=>j.cat===k).length;
