@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>お仕事マップ｜学童・美術館・アート教室</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<style>
+:root{--bg:#f4f1ea;--ink:#1d1b18;--mut:#6b655c;--line:#d9d3c7;--panel:#fff;
+--gakudo:#e0612f;--jidokan:#d99a1e;--museum:#2f5d8a;--art:#8a3f8f;--red:#c8231e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{font:15px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;color:var(--ink);background:var(--bg);display:flex;flex-direction:column}
+header{padding:10px 14px 8px;background:var(--panel);border-bottom:1px solid var(--line);z-index:500}
+h1{margin:0;font-size:20px;line-height:1.25}
+.sub{color:var(--mut);font-size:13px;margin:2px 0 8px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.chip{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:6px 12px;font:inherit;font-size:14px;min-height:36px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.urgent{margin-top:8px;font-size:13px;white-space:nowrap;overflow-x:auto;background:#fdecea;color:var(--red);border-radius:8px;padding:6px 10px}
+.urgent button{background:none;border:0;color:var(--red);font:inherit;text-decoration:underline;cursor:pointer;padding:0 2px}
+main{flex:1;position:relative}
+#map{position:absolute;inset:0;background:#dfe7ea}
+#sheet{position:absolute;z-index:600;background:var(--panel);box-shadow:0 -4px 24px rgba(0,0,0,.18);overflow-y:auto;display:none;
+left:0;right:0;bottom:0;max-height:72%;border-radius:16px 16px 0 0;padding:14px 16px 20px}
+@media(max-width:600px){h1{font-size:18px}.sub{font-size:12px;margin-bottom:6px}.chip{padding:4px 10px;min-height:34px}}
+@media(min-width:820px){#sheet{left:auto;top:12px;right:12px;bottom:12px;width:400px;max-height:none;border-radius:14px}}
+#sheet.on{display:block}
+.close{position:sticky;top:0;float:right;border:0;background:#eee;border-radius:50%;width:36px;height:36px;font-size:20px;cursor:pointer}
+.tag{display:inline-block;color:#fff;font-size:12px;border-radius:4px;padding:1px 8px;margin-bottom:6px}
+.card h2{font-size:19px;line-height:1.35;margin:0 0 2px}
+.fac{color:var(--mut);margin:0 0 10px;font-size:14px}
+.pay{font-size:18px;font-weight:700;margin:6px 0}
+.fit{background:#eef6ec;border-left:4px solid #3c8a3c;padding:8px 10px;border-radius:4px;margin:8px 0 12px;font-size:14px}
+dl{margin:0;display:grid;grid-template-columns:5.5em 1fr;gap:6px 10px;font-size:14px}
+dt{color:var(--mut)}dd{margin:0}
+.dl-soon{color:var(--red);font-weight:700}
+.note{font-size:13px;background:#fff7e0;border-radius:6px;padding:8px 10px;margin-top:10px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{flex:1 1 150px;text-align:center;text-decoration:none;border-radius:10px;padding:12px;font-weight:700;min-height:44px}
+.btn.p{background:var(--ink);color:#fff}.btn.s{border:2px solid var(--ink);color:var(--ink)}
+.many{list-style:none;padding:0;margin:8px 0 0}
+.many li button{width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px;margin-bottom:8px;font:inherit;cursor:pointer}
+.foot{font-size:12px;color:var(--mut);margin-top:14px}
+.pin{width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.cl{background:var(--ink);color:#fff;border:3px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.help{position:absolute;z-index:550;right:12px;bottom:28px;background:var(--panel);border-radius:10px;padding:8px 12px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.15);max-width:calc(100% - 24px)}
+:focus-visible{outline:3px solid #2f5d8a;outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <h1>お仕事マップ</h1>
+  <p class="sub">学童・児童館・美術館・こどもアート教室｜<span id="cnt"></span>件｜<span id="chk"></span>時点</p>
+  <div class="chips" id="chips" role="group" aria-label="仕事の種類"></div>
+  <div class="urgent" id="urgent" hidden></div>
+</header>
+<main>
+  <div id="map" aria-label="地図"></div>
+  <div class="help" id="help">数字の丸を押すと拡大します。ピンを押すと詳細が出ます。</div>
+  <aside id="sheet" aria-live="polite"></aside>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="jobs.js"></script>
+<script>
+{
+const CATS={gakudo:{n:'学童保育',c:'var(--gakudo)'},jidokan:{n:'児童館',c:'var(--jidokan)'},museum:{n:'美術館',c:'var(--museum)'},art:{n:'アート教室',c:'var(--art)'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const jobs=window.JOBS||[];
+const t=new Date();const today=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+const daysLeft=s=>{if(!s)return null;const[y,m,d]=s.split('-').map(Number);return Math.round((new Date(y,m-1,d)-today)/864e5)};
+document.getElementById('chk').textContent=(window.CHECKED||'').replace(/^(\d+)-0?(\d+)-0?(\d+)$/,'$1年$2月$3日');
+
+const map=L.map('map',{zoomControl:true,attributionControl:true}).setView([36.2,137.5],5);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
+const group=L.markerClusterGroup({showCoverageOnHover:false,disableClusteringAtZoom:14,maxClusterRadius:60,spiderfyOnMaxZoom:true,
+  iconCreateFunction:c=>{const n=c.getChildCount();const s=n>9?52:n>3?44:38;return L.divIcon({html:'<div class="cl" style="width:'+s+'px;height:'+s+'px;font-size:'+(s/2.6)+'px">'+n+'</div>',className:'',iconSize:[s,s]})}});
+map.addLayer(group);
+
+new ResizeObserver(()=>map.invalidateSize()).observe(document.getElementById('map'));
+const seen={};
+jobs.forEach(j=>{const k=j.lat+','+j.lng;const n=seen[k]=(seen[k]||0)+1;if(n>1){j.lng+=0.0006*(n-1);j.lat-=0.0003*(n-1)}});
+const markers=jobs.map(j=>{
+  const m=L.marker([j.lat,j.lng],{title:j.facility,icon:L.divIcon({className:'',html:'<div class="pin" style="background:'+CATS[j.cat].c+'"></div>',iconSize:[26,26],iconAnchor:[13,26]})});
+  m.on('click',()=>focus(j));
+  m.job=j;return m;
+});
+
+const sheet=document.getElementById('sheet');
+function focus(j){show(j);map.invalidateSize();const z=Math.max(map.getZoom(),15);
+  if(innerWidth<820){const off=sheet.offsetHeight/2;const p=map.project([j.lat,j.lng],z).add([0,off]);map.setView(map.unproject(p,z),z)}
+  else{const p=map.project([j.lat,j.lng],z).add([210,0]);map.setView(map.unproject(p,z),z)}}
+function show(j){
+  const k=CATS[j.cat];const dleft=daysLeft(j.dl);
+  const soon=dleft!==null&&dleft<=14;
+  const gm='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(j.address+' '+j.facility.replace(/（.*?）/g,''));
+  sheet.innerHTML='<button class="close" aria-label="閉じる">×</button><div class="card">'+
+   '<span class="tag" style="background:'+k.c+'">'+esc(k.n)+'</span>'+
+   '<h2>'+esc(j.title)+'</h2><p class="fac">'+esc(j.facility)+'<br>'+esc(j.employer)+'</p>'+
+   '<div class="pay">'+esc(j.pay)+'</div>'+
+   '<div class="fit"><b>応募できるポイント</b><br>'+esc(j.fit)+'</div>'+
+   '<dl><dt>雇用形態</dt><dd>'+esc(j.emp)+'</dd><dt>応募条件</dt><dd>'+esc(j.elig)+'</dd><dt>勤務時間</dt><dd>'+esc(j.hours)+'</dd>'+
+   '<dt>休日</dt><dd>'+esc(j.off)+'</dd><dt>残業</dt><dd>'+esc(j.ot)+'</dd>'+
+   '<dt>締切</dt><dd'+(soon?' class="dl-soon"':'')+'>'+esc(j.deadline)+(soon?'（あと'+dleft+'日）':'')+'</dd>'+
+   '<dt>住所</dt><dd>'+esc(j.address)+'</dd></dl>'+
+   (j.note?'<div class="note">注意点：'+esc(j.note)+'</div>':'')+
+   '<div class="btns"><a class="btn p" href="'+esc(j.url)+'" target="_blank" rel="noopener">求人ページを開く</a>'+
+   '<a class="btn s" href="'+esc(gm)+'" target="_blank" rel="noopener">Googleマップで見る</a></div>'+
+   '<p class="foot">'+esc((window.CHECKED||''))+'時点の情報です。応募前に必ず求人ページで最新の内容を確認してください。地図のピンは住所から求めた目安の位置です。</p></div>';
+  sheet.classList.add('on');sheet.scrollTop=0;
+  sheet.querySelector('.close').onclick=()=>sheet.classList.remove('on');
+  document.getElementById('help').hidden=true;
+}
+
+let cur='all';
+const chips=document.getElementById('chips');
+const opts=[['all','すべて',null]].concat(Object.entries(CATS).map(([k,v])=>[k,v.n,v.c]));
+function render(){
+  const list=jobs.filter(j=>cur==='all'||j.cat===cur);
+  chips.innerHTML=opts.map(([k,n,c])=>{const cnt=k==='all'?jobs.length:jobs.filter(j=>j.cat===k).length;
+    return '<button class="chip" data-k="'+k+'" aria-pressed="'+(k===cur)+'">'+(c?'<span class="dot" style="background:'+c+'"></span>':'')+esc(n)+' '+cnt+'</button>'}).join('');
+  group.clearLayers();group.addLayers(markers.filter(m=>list.includes(m.job)));
+  document.getElementById('cnt').textContent=list.length;
+  if(list.length)map.fitBounds(L.latLngBounds(list.map(j=>[j.lat,j.lng])),{padding:[30,30],maxZoom:12});
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;sheet.classList.remove('on');render()});
+
+const urg=jobs.filter(j=>{const d=daysLeft(j.dl);return d!==null&&d>=0&&d<=14});
+const ug=document.getElementById('urgent');
+if(urg.length){ug.hidden=false;ug.innerHTML='締切が近い：'+urg.map(j=>'<button data-id="'+j.id+'">'+esc(j.short||j.facility.replace(/（.*?）/g,''))+'（あと'+daysLeft(j.dl)+'日）</button>').join(' ');
+  ug.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const m=markers.find(x=>x.job.id==b.dataset.id);
+    cur='all';render();focus(m.job)})}
+render();
+}
+</script>
+</body>
+</html>
