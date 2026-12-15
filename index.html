@@ -112,7 +112,7 @@ function show(j){
    (j.note?'<div class="note">注意点：'+esc(j.note)+'</div>':'')+
    '<div class="btns"><a class="btn p" href="'+esc(j.url)+'" target="_blank" rel="noopener">求人ページを開く</a>'+
    '<a class="btn s" href="'+esc(gm)+'" target="_blank" rel="noopener">Googleマップで見る</a></div>'+
-   '<p class="foot">'+esc((window.CHECKED||''))+'時点の情報です。応募前に必ず求人ページで最新の内容を確認してください。地図のピンは住所から求めた目安の位置です。</p></div>';
+   '<p class="foot">'+esc(j.checked||window.CHECKED||'')+'時点の情報です。応募前に必ず求人ページで最新の内容を確認してください。地図のピンは住所から求めた目安の位置です。</p></div>';
   sheet.classList.add('on');sheet.scrollTop=0;
   sheet.querySelector('.close').onclick=()=>sheet.classList.remove('on');
   document.getElementById('help').hidden=true;
