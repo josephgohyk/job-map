@@ -1,5 +1,5 @@
 // 確認日: 1〜44番 2026-12-15、45番以降 2026-12-16
-window.CHECKED="2026-12-16";
+window.CHECKED="2026-12-17";
 window.JOBS=[
 {
 "id": 1,
@@ -24,7 +24,8 @@ window.JOBS=[
 "lng": 133.898407,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 2,
@@ -50,7 +51,8 @@ window.JOBS=[
 "lng": 130.401581,
 "checked": "2026-12-15",
 "artDeg": true,
-"apr27": true
+"apr27": true,
+"kaikei": true
 },
 {
 "id": 3,
@@ -76,7 +78,8 @@ window.JOBS=[
 "lng": 130.401581,
 "checked": "2026-12-15",
 "artDeg": true,
-"apr27": true
+"apr27": true,
+"kaikei": true
 },
 {
 "id": 4,
@@ -101,7 +104,8 @@ window.JOBS=[
 "lng": 135.314087,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 5,
@@ -126,7 +130,8 @@ window.JOBS=[
 "lng": 135.343109,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 6,
@@ -151,7 +156,8 @@ window.JOBS=[
 "lng": 135.492264,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 8,
@@ -176,7 +182,8 @@ window.JOBS=[
 "lng": 135.782974,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 9,
@@ -201,7 +208,8 @@ window.JOBS=[
 "lng": 135.736053,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 10,
@@ -226,7 +234,8 @@ window.JOBS=[
 "lng": 135.35527,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 11,
@@ -251,7 +260,8 @@ window.JOBS=[
 "lng": 135.334137,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "id": 12,
@@ -276,7 +286,8 @@ window.JOBS=[
 "lng": 132.549042,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 13,
@@ -301,7 +312,8 @@ window.JOBS=[
 "lng": 132.584137,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 14,
@@ -326,7 +338,8 @@ window.JOBS=[
 "lng": 134.127686,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 15,
@@ -351,7 +364,8 @@ window.JOBS=[
 "lng": 134.088974,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 16,
@@ -376,7 +390,8 @@ window.JOBS=[
 "lng": 132.785278,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 17,
@@ -401,7 +416,8 @@ window.JOBS=[
 "lng": 130.716461,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 18,
@@ -426,7 +442,8 @@ window.JOBS=[
 "lng": 131.008987,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 19,
@@ -451,7 +468,8 @@ window.JOBS=[
 "lng": 135.772919,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 21,
@@ -476,7 +494,8 @@ window.JOBS=[
 "lng": 140.742813,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 22,
@@ -501,7 +520,8 @@ window.JOBS=[
 "lng": 141.414795,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 23,
@@ -526,7 +546,8 @@ window.JOBS=[
 "lng": 140.86171,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 24,
@@ -551,7 +572,8 @@ window.JOBS=[
 "lng": 140.90004,
 "checked": "2026-12-15",
 "artDeg": true,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "id": 25,
@@ -576,7 +598,8 @@ window.JOBS=[
 "lng": 140.909622,
 "checked": "2026-12-15",
 "artDeg": true,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 26,
@@ -601,7 +624,8 @@ window.JOBS=[
 "lng": 139.488419,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 27,
@@ -626,7 +650,8 @@ window.JOBS=[
 "lng": 139.532547,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 28,
@@ -651,7 +676,8 @@ window.JOBS=[
 "lng": 139.580368,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "id": 29,
@@ -676,7 +702,8 @@ window.JOBS=[
 "lng": 139.568039,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 30,
@@ -701,7 +728,8 @@ window.JOBS=[
 "lng": 139.508545,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 31,
@@ -726,7 +754,8 @@ window.JOBS=[
 "lng": 139.611374,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 32,
@@ -751,7 +780,8 @@ window.JOBS=[
 "lng": 138.392914,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 33,
@@ -776,7 +806,8 @@ window.JOBS=[
 "lng": 138.399612,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 34,
@@ -801,7 +832,8 @@ window.JOBS=[
 "lng": 137.761627,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 35,
@@ -826,7 +858,8 @@ window.JOBS=[
 "lng": 136.954758,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 36,
@@ -851,7 +884,8 @@ window.JOBS=[
 "lng": 137.038773,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "id": 37,
@@ -876,7 +910,8 @@ window.JOBS=[
 "lng": 137.00769,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 38,
@@ -901,7 +936,8 @@ window.JOBS=[
 "lng": 130.600922,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 39,
@@ -926,7 +962,8 @@ window.JOBS=[
 "lng": 133.99559,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 40,
@@ -951,7 +988,8 @@ window.JOBS=[
 "lng": 133.99559,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 41,
@@ -976,7 +1014,8 @@ window.JOBS=[
 "lng": 133.99559,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 42,
@@ -1001,7 +1040,8 @@ window.JOBS=[
 "lng": 141.356247,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "id": 43,
@@ -1026,7 +1066,8 @@ window.JOBS=[
 "lng": 139.86824,
 "checked": "2026-12-15",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "jidokan",
@@ -1051,7 +1092,8 @@ window.JOBS=[
 "lng": 140.579987,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1076,7 +1118,8 @@ window.JOBS=[
 "lng": 141.127518,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1101,7 +1144,8 @@ window.JOBS=[
 "lng": 140.289215,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1126,7 +1170,8 @@ window.JOBS=[
 "lng": 139.835556,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1151,7 +1196,8 @@ window.JOBS=[
 "lng": 140.896118,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1176,7 +1222,8 @@ window.JOBS=[
 "lng": 140.057648,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "jidokan",
@@ -1201,7 +1248,8 @@ window.JOBS=[
 "lng": 139.996277,
 "checked": "2026-12-16",
 "artDeg": true,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1226,7 +1274,8 @@ window.JOBS=[
 "lng": 140.030106,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1251,7 +1300,8 @@ window.JOBS=[
 "lng": 139.81218,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1276,7 +1326,8 @@ window.JOBS=[
 "lng": 139.211761,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1301,7 +1352,8 @@ window.JOBS=[
 "lng": 140.013702,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1326,7 +1378,8 @@ window.JOBS=[
 "lng": 140.090622,
 "checked": "2026-12-16",
 "artDeg": true,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1351,7 +1404,8 @@ window.JOBS=[
 "lng": 139.895782,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1376,7 +1430,8 @@ window.JOBS=[
 "lng": 137.268478,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1401,7 +1456,8 @@ window.JOBS=[
 "lng": 137.212601,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1426,7 +1482,8 @@ window.JOBS=[
 "lng": 136.699493,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1451,7 +1508,8 @@ window.JOBS=[
 "lng": 137.976028,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1476,7 +1534,8 @@ window.JOBS=[
 "lng": 137.133713,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1501,7 +1560,8 @@ window.JOBS=[
 "lng": 136.402374,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1526,7 +1586,8 @@ window.JOBS=[
 "lng": 136.622574,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1551,7 +1612,8 @@ window.JOBS=[
 "lng": 136.6026,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1576,7 +1638,8 @@ window.JOBS=[
 "lng": 136.00679,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1601,7 +1664,8 @@ window.JOBS=[
 "lng": 135.960724,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1626,7 +1690,8 @@ window.JOBS=[
 "lng": 135.543503,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1651,7 +1716,8 @@ window.JOBS=[
 "lng": 135.501205,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1676,7 +1742,8 @@ window.JOBS=[
 "lng": 135.471817,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1701,7 +1768,8 @@ window.JOBS=[
 "lng": 137.171234,
 "checked": "2026-12-16",
 "artDeg": true,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1726,7 +1794,8 @@ window.JOBS=[
 "lng": 136.902618,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1751,7 +1820,8 @@ window.JOBS=[
 "lng": 136.935776,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1776,7 +1846,8 @@ window.JOBS=[
 "lng": 135.336227,
 "checked": "2026-12-16",
 "artDeg": true,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1801,7 +1872,8 @@ window.JOBS=[
 "lng": 135.415451,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "jidokan",
@@ -1826,7 +1898,8 @@ window.JOBS=[
 "lng": 135.135681,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1851,7 +1924,8 @@ window.JOBS=[
 "lng": 130.919724,
 "checked": "2026-12-16",
 "artDeg": true,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1876,7 +1950,8 @@ window.JOBS=[
 "lng": 132.214981,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "jidokan",
@@ -1901,7 +1976,8 @@ window.JOBS=[
 "lng": 134.546143,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1926,7 +2002,8 @@ window.JOBS=[
 "lng": 131.837387,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -1951,7 +2028,8 @@ window.JOBS=[
 "lng": 133.911163,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "jidokan",
@@ -1976,7 +2054,8 @@ window.JOBS=[
 "lng": 130.39772,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -2001,7 +2080,8 @@ window.JOBS=[
 "lng": 129.96051,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -2026,7 +2106,8 @@ window.JOBS=[
 "lng": 130.473206,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -2051,7 +2132,8 @@ window.JOBS=[
 "lng": 127.798828,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -2076,7 +2158,8 @@ window.JOBS=[
 "lng": 127.729446,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "gakudo",
@@ -2101,7 +2184,8 @@ window.JOBS=[
 "lng": 127.69725,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2127,7 +2211,8 @@ window.JOBS=[
 "lng": 130.405487,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2153,7 +2238,8 @@ window.JOBS=[
 "lng": 136.904938,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2179,7 +2265,8 @@ window.JOBS=[
 "lng": 136.500809,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2205,7 +2292,8 @@ window.JOBS=[
 "lng": 138.385635,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2230,7 +2318,8 @@ window.JOBS=[
 "lng": 134.86702,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2255,7 +2344,8 @@ window.JOBS=[
 "lng": 136.667191,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2280,7 +2370,8 @@ window.JOBS=[
 "lng": 135.503998,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2305,7 +2396,8 @@ window.JOBS=[
 "lng": 136.955215,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2330,7 +2422,8 @@ window.JOBS=[
 "lng": 135.457458,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2355,7 +2448,8 @@ window.JOBS=[
 "lng": 135.415222,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2380,7 +2474,8 @@ window.JOBS=[
 "lng": 135.469788,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2405,7 +2500,8 @@ window.JOBS=[
 "lng": 132.742554,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2431,7 +2527,8 @@ window.JOBS=[
 "lng": 141.005066,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "art",
@@ -2457,7 +2554,8 @@ window.JOBS=[
 "lng": 135.794586,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": true
+"apr27": true,
+"kaikei": false
 },
 {
 "cat": "art",
@@ -2482,7 +2580,8 @@ window.JOBS=[
 "lng": 136.894913,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
 },
 {
 "cat": "culture",
@@ -2508,6 +2607,58 @@ window.JOBS=[
 "lng": 135.758896,
 "checked": "2026-12-16",
 "artDeg": false,
-"apr27": false
+"apr27": false,
+"kaikei": false
+},
+{
+"cat": "gakudo",
+"title": "児童支援員Ⅰ（会計年度任用職員・フルタイム）",
+"employer": "草加市",
+"facility": "草加市内の直営児童クラブ（住吉児童館児童クラブ など）",
+"address": "埼玉県草加市高砂1-1-1",
+"emp": "会計年度任用職員（2027年4月〜2028年3月、再任用あり）",
+"pay": "月給232,882円〜252,174円（地域手当込み）＋期末・勤勉手当（条件あり）",
+"payMin": 232882,
+"elig": "資格・免許不問（保育士なしの区分）",
+"fit": "資格不問の区分なので応募できます。週38時間45分のフルタイム",
+"hours": "8:00〜19:00の間で1日7時間45分（月〜土のうち週5日）",
+"off": "記載なし（月〜土のうち週5日勤務）",
+"ot": "記載なし",
+"deadline": "2027年1月14日（先に電話 048-922-1448、その後申込書を提出）",
+"dl": "2027-01-14",
+"url": "https://www.city.soka.saitama.jp/cont/s1602/040/020/020/PAGE000000000000085524.html",
+"note": "勤務先は市内の児童クラブのどこか（選べない可能性あり）。ピンは草加市役所の位置",
+"short": "草加市 児童支援員",
+"kaikei": true,
+"apr27": true,
+"id": 108,
+"lat": 35.825054,
+"lng": 139.805649,
+"checked": "2026-12-17"
+},
+{
+"cat": "gakudo",
+"title": "放課後児童クラブ支援員（会計年度任用職員・常勤）",
+"employer": "八幡浜市",
+"facility": "八幡浜市内の公設児童クラブ（8か所のどこか）",
+"address": "愛媛県八幡浜市北浜1丁目1-1",
+"emp": "会計年度任用職員（2027年4月〜2028年3月、年度ごとに更新あり）",
+"pay": "月給159,230円（1日4.5時間が基本、超えた分は残業代）＋期末・勤勉手当",
+"payMin": 159230,
+"elig": "放課後児童支援員認定資格研修の修了",
+"fit": "放課後児童支援員が必須条件で、彼女は持っています",
+"hours": "平日13:30〜18:00、長期休み・第2/4土曜は8:00〜18:00",
+"off": "日祝・第1/3/5土曜・年末年始・お盆",
+"ot": "4.5時間を超えた分は時間外手当",
+"deadline": "2027年1月27日 必着（郵送可）",
+"dl": "2027-01-27",
+"url": "https://www.city.yawatahama.ehime.jp/doc/2026121400015",
+"note": "平日は短時間で月給は18万円未満。体の負担は少なめ。ピンは市役所の位置",
+"kaikei": true,
+"apr27": true,
+"id": 109,
+"lat": 33.46283,
+"lng": 132.423309,
+"checked": "2026-12-17"
 }
 ];

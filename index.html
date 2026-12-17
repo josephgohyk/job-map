@@ -128,8 +128,8 @@ function show(j){
 }
 
 let cur='all';
-const FIL=[['pay','月給20万円以上',j=>(j.payMin||0)>=200000],['sei','正職員のみ',j=>/^正/.test(j.emp||'')],
-  ['art','美大卒が応募条件',j=>!!j.artDeg],['apr','2027年4月スタート',j=>!!j.apr27]];
+const FIL=[['pay18','月給18万円以上',j=>(j.payMin||0)>=180000],['pay','月給20万円以上',j=>(j.payMin||0)>=200000],['sei','正職員のみ',j=>/^正/.test(j.emp||'')],
+  ['art','美大卒が応募条件',j=>!!j.artDeg],['apr','2027年4月スタート',j=>!!j.apr27],['kai','市の会計年度任用職員',j=>!!j.kaikei]];
 const on=new Set();let fopen=false;
 const pass=j=>FIL.every(([k,,f])=>!on.has(k)||f(j));
 const fp=document.getElementById('fpanel');
